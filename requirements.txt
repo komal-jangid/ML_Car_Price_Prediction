@@ -1,0 +1,13 @@
+panda
+numpy
+matplotlib
+seaborn
+six
+scikit-learn
+sqlalchemy
+pymysql
+ipykernel
+cryptography
+
+
+pip install -r requrements.txt   -to install all file at once
